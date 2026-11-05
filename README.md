@@ -146,8 +146,6 @@ EduLens/
 └── README.md
 ```
 
-## 🚀 Getting Started
-
 
 
 ### Installation
