@@ -86,10 +86,6 @@ EduLens leverages artificial intelligence to transform traditional learning expe
 - Can be integrated into EdTech startups
 - Supports AI-based learning solutions
 
-#### 15. Corporate Training & Certification
-- Generate training quizzes
-- Assess employee learning outcomes
-- Useful for HR and onboarding programs
 
 ## 🛠️ Tech Stack
 
