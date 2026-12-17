@@ -82,9 +82,7 @@ EduLens leverages artificial intelligence to transform traditional learning expe
 - Useful for JEE, NEET, GATE, UPSC aspirants
 - Fast revision and practice quizzes
 
-#### 14. Online Education Platforms
-- Can be integrated into EdTech startups
-- Supports AI-based learning solutions
+
 
 
 ## 🛠️ Tech Stack
