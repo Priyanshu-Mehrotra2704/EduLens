@@ -64,12 +64,7 @@ EduLens leverages artificial intelligence to transform traditional learning expe
 - Login & registration with role verification
 - Protects user data and academic content
 
-#### 11. Scalable Architecture
-- Backend APIs allow future expansion
-- Can integrate:
-  - Video lectures
-  - Attendance systems
-  - LMS platforms
+
 
 ### 🌐 Real-World Applications
 
