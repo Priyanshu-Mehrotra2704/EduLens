@@ -1,6 +1,6 @@
 # 📘 EduLens – AI-Powered Educational Assistance Platform
 
-EduLens is an AI-powered educational assistance platform designed to simplify learning, assessment, and academic management for students, teachers, and administrators.
+EduLens is an AI-powered educational assistance platform designed to simplify learning, assessment, and academic management for students, teachers and admin
 
 ## 🌟 Overview
 
