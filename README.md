@@ -4,7 +4,7 @@ EduLens is an AI-powered educational assistance platform designed to simplify le
 
 ## 🌟 Overview
 
-EduLens leverages artificial intelligence to transform traditional learning experiences by providing smart note summarization, automated quiz generation, personalized learning recommendations, and comprehensive performance analytics.
+EduLens leverages artificial intelligence to transform traditional learning experiences by providing smart note summarization, automated quiz generation, personalized learning, and comprehensive performance analytics.
 
 ## 🎯 Uses & Applications
 
